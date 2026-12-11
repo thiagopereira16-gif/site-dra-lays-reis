@@ -7,7 +7,8 @@
   "rqe_geriatria": "",
   "_rqe_geriatria": "Preencha SOMENTE se ela obtiver título de especialista em geriatria registrado no CRM (RQE). A pós-graduação NÃO equivale a RQE.",
   "formacao": [
-    "Graduação em Medicina"
+    "Graduação em Medicina",
+    "MÉDICA com pós-graduação lato sensu em Geriatria pela Faculdade Israelita de Ciências da Saúde Albert Einstein – NÃO ESPECIALISTA"
   ],
   "whatsapp": "77981043392",
   "cidade": "Vitória da Conquista/BA",
@@ -28,5 +29,6 @@
   "google_site_verification": "",
   "_google_site_verification": "Código da verificação do Google Search Console (opção 'tag HTML'), só o valor do content.",
   "responsavel_dados": "Dra. Lays Reis, CRM-BA 36245. Contato para assuntos de privacidade: WhatsApp (77) 98104-3392.",
-  "gtm_id": "GTM-TKXBQNKL"
+  "gtm_id": "GTM-TKXBQNKL",
+  "_formacao": "Pós-graduação lato sensu: a Resolução CFM 2.336/2023 exige a expressão NÃO ESPECIALISTA, em caixa alta, sempre que for divulgada. Não remover a expressão nem levar a pós para anúncios ou destaque."
 }
