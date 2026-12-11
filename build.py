@@ -216,10 +216,10 @@ def faqs_robo():
         return "Essa informação será confirmada pelo WhatsApp." if pend(x) else x
     return [
         ("Onde é o consultório?", f"{val('endereco')}, {val('local_nome')}, {CFG['cidade']}."),
-        ("Atende plano de saúde?", val("convenios")),
+        ("Atende plano de saúde?", "Não. O atendimento é somente particular. Valores e horários pelo WhatsApp."),
         ("Quais os horários?", val("horarios")),
         ("Quanto tempo dura a consulta?", val("duracao_consulta")),
-        ("O que levar na primeira consulta?", "Documento com foto, carteirinha do plano (se houver), todos os remédios em uso "
+        ("O que levar na primeira consulta?", "Documento com foto, todos os remédios em uso "
          "ou as receitas, exames recentes e, se possível, um acompanhante que conheça a rotina do paciente."),
         ("Atende em casa?", val("atende_domicilio")),
         ("É uma emergência", "Em caso de emergência, não aguarde: ligue 192 (SAMU) ou procure o pronto-atendimento mais próximo."),
@@ -496,7 +496,7 @@ def site():
   <span class="eyebrow">Prepare-se</span>
   <h2>O que levar na primeira consulta</h2>
   <ul class="lista-check">
-    <li>Documento com foto e, se houver, carteirinha do convênio</li>
+    <li>Documento com foto</li>
     <li>Todos os medicamentos em uso, nas caixas, ou as receitas</li>
     <li>Exames feitos nos últimos 12 meses</li>
     <li>Um acompanhante que conheça a rotina do paciente</li>
@@ -520,14 +520,14 @@ def site():
     <div class="item"><h3>Endereço</h3><p>{v('local_nome')}<br>{v('endereco')}<br>{html.escape(CFG['cidade'])}</p>
       <a class="btn btn-borda" href="{mapa}" target="_blank" rel="noopener">Como chegar</a></div>
     <div class="item"><h3>Horários</h3><p>{v('horarios')}</p></div>
-    <div class="item"><h3>Convênios</h3><p>{v('convenios')}</p></div>
+    <div class="item"><h3>Atendimento particular</h3><p>{v('convenios')}</p></div>
   </div>
 </div></section>
 
 <section class="alt" id="duvidas"><div class="wrap">
   <span class="eyebrow">Perguntas e respostas</span>
   <h2>Dúvidas frequentes</h2>
-  <details><summary>Atende convênio?</summary><p>{v('convenios')}</p></details>
+  <details><summary>Atende convênio?</summary><p>Não. {v('convenios')}</p></details>
   <details><summary>Faz atendimento em casa?</summary><p>{v('atende_domicilio')}</p></details>
   <details><summary>Quanto tempo dura a consulta?</summary><p>{v('duracao_consulta')}</p></details>
   <details><summary>Preciso ir com acompanhante?</summary><p>É recomendado. O acompanhante ajuda a

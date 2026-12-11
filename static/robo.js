@@ -144,10 +144,11 @@
   }
 
   function pagamento() {
-    fala('O atendimento será por plano de saúde ou particular?', function () {
-      opcoes(['Plano de saúde', 'Particular', 'Ainda não sei'].map(function (t) {
-        return { t: t, f: function () { dados.pagamento = t; periodo(); } };
-      }));
+    fala('Importante: o atendimento é <strong>somente particular</strong> (não atende planos de saúde). Podemos seguir?', function () {
+      opcoes([
+        { t: 'Sim, quero agendar', f: function () { dados.pagamento = 'Particular'; periodo(); } },
+        { t: 'Quero saber o valor', f: function () { dados.pagamento = 'Particular – gostaria de saber o valor'; periodo(); } }
+      ]);
     });
   }
 
