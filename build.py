@@ -257,7 +257,7 @@ def cartao_post(p, raiz):
 def topo(raiz):
     return f"""<a class="pular" href="#conteudo">Pular para o conteúdo</a>
 <header class="topo"><div class="wrap">
-  <a class="marca" href="{raiz or './'}"><strong class="assinatura">{NOME}</strong><span>Médica · {REGISTRO}</span></a>
+  <a class="marca" href="{raiz or './'}"><strong class="assinatura">{NOME}</strong><span>Atendimento ao Idoso</span></a>
   <nav class="menu" aria-label="Seções"><a href="{raiz}#atendimento">Atendimento</a><a href="{raiz}conteudos/">Conteúdos</a>
   <a href="{raiz}#sobre">A médica</a><a href="{raiz}#onde">Onde</a></nav>
   <a class="btn btn-zap" href="{link_wa('site')}" data-robo>{ICONE_ZAP}<span>Fale comigo</span></a>
@@ -379,7 +379,7 @@ def site():
                  '<div class="chip chip-2"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" '
                  'stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 '
                  '5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg></span>'
-                 '<span>Atendimento ao idoso<small>Vitória da Conquista – BA</small></span></div>')
+                 '<span>Cuidado integral<small>Paciente e família juntos</small></span></div>')
         foto_hero = foto_hero[:-len("</div>")] + chips + "</div>"
     foto_sobre = foto("foto_sobre", "foto-sobre") or f'<div class="monograma" aria-hidden="true">{INICIAIS}</div>'
     titulo_pag = f"{NOME} | Atendimento ao Idoso em Vitória da Conquista"
@@ -412,8 +412,7 @@ def site():
   <div>
     <h1 class="assinatura">{NOME}</h1>
     <span class="filete"></span>
-    <p class="tema">Saúde do idoso</p>
-    <p class="credencial">{TITULO}<br>{REGISTRO}</p>
+    <p class="tema">Atendimento ao Idoso</p>
     <p class="lead">Cuidado integral e personalizado para mais qualidade de vida e autonomia, com tempo
     para ouvir o paciente e a família.</p>
     <div class="acoes"><a class="btn btn-zap" href="{link_wa('site')}" data-robo>{ICONE_ZAP}<span>Conversar com a {NOME}</span></a>
