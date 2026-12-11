@@ -17,7 +17,7 @@ Um arquivo com data futura só aparece no site a partir daquela data.
 ## Regras inegociáveis
 
 1. **Fontes primárias e verificadas.** Toda afirmação médica precisa de base em fonte confiável: OMS, Ministério da Saúde, sociedades médicas (SBGG, AGS, SBC, SBD etc.), artigos indexados (PubMed/PMC, DOI) ou diretrizes oficiais. Abrir e conferir cada referência antes de citar. Nunca inventar autor, ano, número, DOI ou estatística. Se não for possível confirmar, não usar.
-2. **Ética médica (Resolução CFM 2.336/2023).** Sem promessa de resultado, sem sensacionalismo, sem "cura", sem "o melhor", sem antes e depois, sem preço. Nunca chamar a Dra. Lays Reis de geriatra ou especialista; quando citada, usar "MÉDICA com pós-graduação em Geriatria – NÃO ESPECIALISTA, CRM-BA 36245".
+2. **Ética médica (Resolução CFM 2.336/2023).** Sem promessa de resultado, sem sensacionalismo, sem "cura", sem "o melhor", sem antes e depois, sem preço. Nunca chamar a Dra. Lays Reis de geriatra ou especialista e não mencionar a pós-graduação em Geriatria (só pode ser divulgada com a expressão "NÃO ESPECIALISTA", que se decidiu não usar). Quando citada: "Dra. Lays Reis, médica, CRM-BA 36245".
 3. **Não prescrever.** Nada de doses, nomes de remédios para automedicação ou orientação para suspender tratamento. Encaminhar sempre à avaliação individual.
 4. **Sinais de alarme.** Quando o tema envolver urgência (AVC, queda com trauma, dor no peito, confusão súbita), informar o 192 (SAMU).
 5. **Não repetir tema** já publicado (conferir os títulos em `conteudos/`).

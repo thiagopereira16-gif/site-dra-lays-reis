@@ -377,9 +377,9 @@ def site():
         chips = ('<a class="chip chip-1" href="#" data-robo><span class="ponto"></span><span>Agende pelo WhatsApp'
                  '<small>Converse direto com a médica</small></span></a>'
                  '<div class="chip chip-2"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" '
-                 'stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10L12 5 2 10l10 5 10-5z"/>'
-                 '<path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></span><span>Pós-graduação em Geriatria'
-                 '<small>Albert Einstein · NÃO ESPECIALISTA</small></span></div>')
+                 'stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 '
+                 '5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg></span>'
+                 '<span>Atendimento ao idoso<small>Vitória da Conquista – BA</small></span></div>')
         foto_hero = foto_hero[:-len("</div>")] + chips + "</div>"
     foto_sobre = foto("foto_sobre", "foto-sobre") or f'<div class="monograma" aria-hidden="true">{INICIAIS}</div>'
     titulo_pag = f"{NOME} | Atendimento ao Idoso em Vitória da Conquista"
@@ -389,8 +389,8 @@ def site():
                     '<p class="intro">Pesquisas, curiosidades e dúvidas frequentes sobre a saúde da pessoa idosa.</p>'
                     '<div class="grade">' + "".join(cartao_post(p, "") for p in POSTS[:3]) +
                     '</div><div class="acoes"><a class="btn btn-borda" href="conteudos/">Ver todos os conteúdos</a></div></div></section>')
-    descricao = (f"{CFG['medica_nome']}, médica com pós-graduação em Geriatria (não especialista), atende pessoas idosas "
-                 "em Vitória da Conquista/BA. Avaliação global, revisão de medicamentos e acompanhamento. Fale pelo WhatsApp.")
+    descricao = (f"{CFG['medica_nome']}, médica, CRM-BA {CFG['crm']}. Atendimento ao idoso em Vitória da Conquista/BA: "
+                 "avaliação global, revisão de medicamentos e acompanhamento. Fale pelo WhatsApp.")
     schema = {
         "@context": "https://schema.org", "@type": "Physician", "name": CFG["medica_nome"],
         "telephone": ("+" + WA) if WA else "", "description": TITULO.replace("–", "-"),
