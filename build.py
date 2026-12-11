@@ -382,7 +382,7 @@ def site():
                  '<small>Albert Einstein · NÃO ESPECIALISTA</small></span></div>')
         foto_hero = foto_hero[:-len("</div>")] + chips + "</div>"
     foto_sobre = foto("foto_sobre", "foto-sobre") or f'<div class="monograma" aria-hidden="true">{INICIAIS}</div>'
-    titulo_pag = f"{NOME} | Médica – Saúde do Idoso em Vitória da Conquista"
+    titulo_pag = f"{NOME} | Atendimento ao Idoso em Vitória da Conquista"
     recentes = ""
     if POSTS:
         recentes = ('<section id="conteudos-recentes"><div class="wrap"><span class="eyebrow">Novidades toda semana</span><h2>Conteúdos recentes</h2>'
@@ -681,6 +681,11 @@ def main():
         svg = qr_svg(origem)
         if svg:
             gravar(f"qrcodes/whatsapp-{origem}.svg", svg)
+
+    # Domínio próprio (ex.: https://www.dralaysreis.com.br): o GitHub Pages lê o arquivo CNAME
+    host = re.sub(r"^https?://", "", DOMINIO).split("/")[0]
+    if host and not host.endswith("github.io"):
+        gravar("CNAME", host + "\n")
 
     if DOMINIO:
         gravar("robots.txt", f"User-agent: *\nDisallow: /agendar/\nDisallow: /impressos/\nSitemap: {DOMINIO}/sitemap.xml\n")
