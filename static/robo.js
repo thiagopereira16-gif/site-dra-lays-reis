@@ -94,6 +94,7 @@
     var url = linkWhats(texto);
     try {
       if (window.gtag && localStorage.getItem('consentimento') === 'sim') gtag('event', 'clique_whatsapp', { origem: origem, via: 'robo' });
+      if (window.dataLayer && localStorage.getItem('consentimento') === 'sim') dataLayer.push({ event: 'clique_whatsapp', origem: origem, via: 'robo' });
       if (window.fbq && localStorage.getItem('consentimento') === 'sim') fbq('track', 'Contact');
     } catch (e) {}
     rodape.innerHTML = '<a class="robo-zap" href="' + url + '" target="_blank" rel="noopener">Abrir conversa no WhatsApp</a>';

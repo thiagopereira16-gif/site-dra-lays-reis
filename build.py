@@ -103,6 +103,7 @@ def botao(origem, texto="Agendar pelo WhatsApp", classe="btn btn-zap"):
 def rastreamento():
     """Banner de consentimento e tags opcionais. Nada carrega sem aceite."""
     ga, px = CFG.get("ga4_id", "").strip(), CFG.get("meta_pixel_id", "").strip()
+    gtm = CFG.get("gtm_id", "").strip()
     links_origem = json.dumps({k: link_wa(k) for k in ORIGENS}, ensure_ascii=False)
     js_origem = f"""
 <script>
@@ -116,9 +117,12 @@ def rastreamento():
   }}
 }})();
 </script>"""
-    if not ga and not px:
+    if not ga and not px and not gtm:
         return js_origem
     carregar = []
+    if gtm:
+        carregar.append(f"""window.dataLayer=window.dataLayer||[];dataLayer.push({{'gtm.start':new Date().getTime(),event:'gtm.js'}});
+      var g=document.createElement('script');g.async=1;g.src='https://www.googletagmanager.com/gtm.js?id={gtm}';document.head.appendChild(g);""")
     if ga:
         carregar.append(f"""var s=document.createElement('script');s.async=1;s.src='https://www.googletagmanager.com/gtag/js?id={ga}';document.head.appendChild(s);
       window.dataLayer=window.dataLayer||[];window.gtag=function(){{dataLayer.push(arguments)}};gtag('js',new Date());gtag('config','{ga}');""")
@@ -144,6 +148,7 @@ def rastreamento():
     var a = e.target.closest('a[data-zap]');
     if (!a || localStorage.getItem('consentimento') !== 'sim') return;
     if (window.gtag) gtag('event', 'clique_whatsapp', {{ origem: a.dataset.origem }});
+    if (window.dataLayer) dataLayer.push({{ event: 'clique_whatsapp', origem: a.dataset.origem || 'site', via: 'botao' }});
     if (window.fbq) fbq('track', 'Contact');
   }});
 }})();
@@ -586,7 +591,7 @@ def privacidade():
 <h2>O que este site coleta</h2>
 <p>Este site não tem formulário e não pede dados de saúde. Ao tocar no botão de WhatsApp, você é levado ao
 aplicativo WhatsApp, e a conversa passa a seguir as regras daquele serviço e desta política.</p>
-<p>Se você aceitar os cookies, usamos ferramentas de medição (Google Analytics e Pixel da Meta, quando
+<p>Se você aceitar os cookies, usamos ferramentas de medição (Google Tag Manager, Google Ads, Google Analytics e Pixel da Meta, quando
 ativos) para saber de qual canal veio a visita e se houve clique no botão de WhatsApp. Esses dados não
 identificam a sua condição de saúde. Se recusar, nenhuma ferramenta de medição é carregada.</p>
 <h2>Conversas no WhatsApp</h2>
