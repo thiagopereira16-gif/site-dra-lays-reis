@@ -163,6 +163,7 @@ def pagina(titulo, descricao, corpo, raiz="", extra_head="", caminho=None, robo=
             "nome": CFG["medica_nome"],
             "foto": f"{raiz}static/img/{CFG.get('foto_principal', '')}",
             "faqs": [{"p": p, "r": html.escape(r)} for p, r in faqs_robo()],
+            "origens": {k: o[1] for k, o in ORIGENS.items()},
         }
         robo_js = (f'<script>window.ROBO = {json.dumps(conf, ensure_ascii=False)};</script>'
                    f'<script src="{raiz}static/robo.js" defer></script>')

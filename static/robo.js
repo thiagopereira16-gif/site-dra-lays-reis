@@ -8,6 +8,8 @@
     return p.get('origem') || p.get('utm_source') || C.origem || 'site';
   })();
   var dados = {};
+  var deOnde = (C.origens && C.origens[origem]) || 'vim pelo site';
+  deOnde = deOnde.charAt(0).toUpperCase() + deOnde.slice(1);
 
   var raiz = document.createElement('div');
   raiz.className = 'robo';
@@ -114,7 +116,7 @@
 
   function direto() {
     fala('Perfeito! Estou abrindo o WhatsApp da ' + C.nome + ' para você.', function () {
-      irWhats('Olá, ' + C.nome + '! Vim pelo site e gostaria de conversar.');
+      irWhats('Olá, ' + C.nome + '! ' + deOnde + ' e gostaria de conversar.');
     });
   }
 
@@ -157,7 +159,7 @@
   }
 
   function concluir() {
-    var msg = 'Olá, ' + C.nome + '! Vim pelo site e gostaria de agendar uma consulta.\n' +
+    var msg = 'Olá, ' + C.nome + '! ' + deOnde + ' e gostaria de agendar uma consulta.\n' +
       '• Para: ' + dados.para + '\n' +
       (dados.nome ? '• Paciente: ' + dados.nome + '\n' : '') +
       '• Idade: ' + dados.idade + '\n' +
