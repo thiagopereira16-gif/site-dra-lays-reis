@@ -1,0 +1,32 @@
+{
+  "_instrucoes": "Preencha os campos marcados com [PREENCHER] e rode: python3 build.py. Para publicar, rode: python3 build.py --producao (falha se restar campo sem preencher).",
+  "medica_nome": "Dra. Lays Reis",
+  "crm": "36245",
+  "pos_lato_sensu": "Geriatria",
+  "_pos_lato_sensu": "Pós-graduação lato sensu. Pela Resolução CFM 2.336/2023 o anúncio deve trazer 'MÉDICA com pós-graduação em ... NÃO ESPECIALISTA'. O curso precisa estar cadastrado no CRM antes da publicação.",
+  "rqe_geriatria": "",
+  "_rqe_geriatria": "Preencha SOMENTE se ela obtiver título de especialista em geriatria registrado no CRM (RQE). A pós-graduação NÃO equivale a RQE.",
+  "formacao": [
+    "Pós-graduação em Geriatria (lato sensu, 360 horas) – Faculdade Israelita de Ciências da Saúde Albert Einstein, 2025–2026",
+    "Conteúdos cursados: avaliação global do idoso, síndromes geriátricas, manejo de doenças associadas no idoso e gestão do cuidado"
+  ],
+  "whatsapp": "77981043392",
+  "cidade": "Vitória da Conquista/BA",
+  "local_nome": "6º andar – Sala 607",
+  "endereco": "Av. Jorge Teixeira, 29 – Candeias",
+  "horarios": "Consulte os dias e horários disponíveis pelo WhatsApp.",
+  "convenios": "Planos de saúde e atendimento particular. Consulte pelo WhatsApp os planos aceitos.",
+  "atende_domicilio": "Consulte a disponibilidade pelo WhatsApp.",
+  "duracao_consulta": "informada no agendamento",
+  "dominio": "https://thiagopereira16-gif.github.io/site-dra-lays-reis",
+  "_dominio": "Ex.: https://www.drlaysreis.com.br (sem barra final). Necessário para sitemap e link canônico.",
+  "ga4_id": "",
+  "meta_pixel_id": "",
+  "_rastreamento": "Opcionais. Só carregam após o visitante aceitar os cookies, e o único evento enviado é o clique no WhatsApp, sem dado de saúde.",
+  "foto_principal": "dra-lays-reis.jpg",
+  "foto_sobre": "dra-lays-reis-2.jpg",
+  "_fotos": "Fotos fornecidas para uso no site. Não usar no Instagram sem nova autorização da médica.",
+  "google_site_verification": "",
+  "_google_site_verification": "Código da verificação do Google Search Console (opção 'tag HTML'), só o valor do content.",
+  "responsavel_dados": "Dra. Lays Reis, CRM-BA 36245. Contato para assuntos de privacidade: WhatsApp (77) 98104-3392."
+}
