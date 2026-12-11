@@ -2,7 +2,7 @@
 
 Site da Dra. Lays Reis (MÉDICA com pós-graduação em Geriatria – NÃO ESPECIALISTA, CRM-BA 36245), Vitória da Conquista/BA.
 
-- Robô de atendimento que conduz o visitante ao WhatsApp profissional (77) 98104-3392.
+- Robô de atendimento que conduz o visitante ao WhatsApp profissional (77) 99145-0430.
 - Conteúdos com referências científicas em `conteudos/`, publicados três vezes por semana (regras em `PAUTA.md`).
 - Publicação automática pelo GitHub Pages.
 
